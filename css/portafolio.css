@@ -1,0 +1,15 @@
+
+:root{--pf:#4f46e5;--pf2:#06b6d4}
+body{background:#f6f7fb}
+.hero{background:linear-gradient(135deg,#312e81,#4f46e5 55%,#06b6d4);color:#fff}
+.hero .lead{color:#e0e7ff}
+.foto{width:150px;height:150px;object-fit:cover;border-radius:50%;border:5px solid rgba(255,255,255,.35)}
+.card-act{border:0;border-radius:1rem;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card-act:hover{transform:translateY(-4px);box-shadow:0 .8rem 1.6rem rgba(30,27,75,.15)!important}
+.card-act .captura{aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid #eee;background:#fff}
+.badge-u{background:#eef2ff;color:#3730a3}
+.titulo-unidad{border-left:5px solid var(--pf);padding-left:.75rem}
+.filtros .btn.active{background:var(--pf);border-color:var(--pf);color:#fff}
+.btn-pf{background:var(--pf);color:#fff}.btn-pf:hover{background:#4338ca;color:#fff}
+.card-est{border:0;border-radius:1.25rem}
+footer{background:#1e1b4b;color:#c7d2fe}
