@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--etiqueta style para colocar reglas CSS-->
+    <style>
+        table {
+            background-color: brown;
+             color: white;
+        }
+
+        input {
+            background-color: white;
+             color: white;
+        }
+
+        /*Selector por identificadro*/
+        /*se define el atributo id en la etiqueta y seleccionamos con el simbolo #nombreid*/
+        #titulo1 {
+            background-color: black;
+             color: white;
+                }
+
+        #titulo2 {
+            background-color: black;
+             color: white;
+        }
+
+        #poema1 {
+            background-color: rgb(162, 104, 216);
+            color: white;
+        }
+        #Selector1{
+            background-color: rgb(162, 104, 216);
+             color: white;
+        }
+        #Selector2{
+            background-color: cadetblue;
+             color: white;
+        }
+        .poema2{
+            background-color: cadetblue;
+             color: white;
+        }
+        #Formulario{
+            background-color: steelblue;
+            width: 350px;
+            padding: 20px;
+            border: 2px solid black;
+        }
+        label{
+            color: darkblue;
+
+        }
+
+        /*selector por clase*/
+        /*se define el atributo class en la etiqueta y selecciona con el simbolo.*/
+    </style>
+</head>
+
+<body>
+    <!--css en el html-->
+    <!--
+      1:utilizando el atributo style  
+    -->
+    <h2 style="color: aquamarine; background-color: black;">Incluyendo CSS al HTML</h2>
+    <h3 style="color: aqua; background-color: black;">Tabla de poemas</h3>
+    <table border="2">
+        <tr>
+            <td id="titulo1">
+                POEMA
+            </td>
+            <td id="titulo2">SELECTOR</td>
+        </tr>
+        <tr>
+            <td id="poema1">
+                Mis pasos en esta calle
+                Resuenan
+                En otra calle
+                Donde
+                Oigo mis pasos
+                Pasar en esta calle
+                Donde
+                Sólo es real la niebla.
+            </td>
+                   <td id="Selector1">Selector por id (poema1)</td>
+        <tr>
+            <td class="poema2">
+                Cada vez que pienso en ti,
+
+                mis ojos rompen en llanto;
+                y muy triste me pregunto,
+
+                ¿por qué te quiero tanto?
+            </td>
+                   <td id="Selector2">Selector por id (poema2)</td>
+        </tr>
+ 
+        </tr>
+        
+    </table><br>
+    <table border="2">
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+            <td>1</td>
+            <td>2</td>
+    </table>
+    <h3>Formulario</h3>
+    <form id="Formulario">
+ 
+        <!-- Input tipo texto seleccionado por ID -->
+        <label for="nombre">Nombre:</label>
+        <br>
+ 
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Escribe tu nombre">
+ 
+        <br><br>
+ 
+        <!-- Input tipo email seleccionado por CLASS -->
+        <label for="correo">Correo:</label>
+        <br>
+ 
+        <input
+            type="email"
+            id="correo"
+            class="correo"
+            placeholder="Escribe tu correo">
+ 
+        <br><br>
+ 
+        <!-- Textarea seleccionado por nombre de etiqueta -->
+        <label for="comentario">Comentario:</label>
+        <br>
+ 
+        <textarea
+            id="comentario"
+            rows="5"
+            cols="35"
+            placeholder="Escribe un comentario">
+        </textarea>
+ 
+        <br><br>
+ 
+        <input type="submit" value="Enviar">
+ 
+    </form>
+ 
+    <br>
+</body>
+
+</html>
