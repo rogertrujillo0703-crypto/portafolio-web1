@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tipografia en HTML y CSS</title>
+<style>
+    body {
+        padding: 20px;
+        background-color: #fdfdfd;
+    }
+
+    /* font-family: familia tipografica */
+    .serif {
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 22px;
+    }
+
+    .sans-serif {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 22px;
+    }
+
+    .monospace {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 22px;
+    }
+
+    /* font-size: distintas unidades */
+    .px { font-size: 16px; }
+    .em { font-size: 1.5em; }
+    .rem { font-size: 2rem; }
+
+    /* font-weight y font-style */
+    .negrita { font-weight: bold; }
+    .cursiva { font-style: italic; }
+
+    /* combinacion final de estilo tipografico */
+    h1 {
+        font-family: Georgia, serif;
+        font-weight: bold;
+        font-style: italic;
+        font-size: 2.2rem;
+        color: #1e3a8a;
+    }
+</style>
+</head>
+<body>
+
+    <h1>Ejemplos de Tipografia en CSS</h1>
+
+    <p class="serif">Esta linea usa font-family: serif (Times New Roman)</p>
+    <p class="sans-serif">Esta linea usa font-family: sans-serif (Arial)</p>
+    <p class="monospace">Esta linea usa font-family: monospace (Courier New)</p>
+
+    <p class="px">Texto con font-size: 16px (unidad fija)</p>
+    <p class="em">Texto con font-size: 1.5em (relativo al padre)</p>
+    <p class="rem">Texto con font-size: 2rem (relativo a la raiz)</p>
+
+    <p class="negrita">Texto en negrita con font-weight: bold</p>
+    <p class="cursiva">Texto en cursiva con font-style: italic</p>
+
+</body>
+</html>

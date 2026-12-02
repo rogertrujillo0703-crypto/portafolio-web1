@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reino Animal - Mamíferos</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f7f4; color: #222; }
+        header { background: #2e5e3e; color: white; padding: 28px 20px; text-align: center; }
+        header h1 { margin: 0 0 8px; }
+        main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        section { background: white; border-radius: 10px; padding: 18px 22px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+        h2 { color: #2e5e3e; margin-top: 0; }
+        button { background: #2e5e3e; color: white; border: 0; padding: 10px 14px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+        button:hover { background: #3f7d54; }
+        input[type=text], input[type=email], select { padding: 9px; border: 1px solid #aab8aa; border-radius: 6px; font-size: 14px; }
+        .herramientas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px; }
+        .herramientas label { margin-right: 8px; }
+        #cajaDato { background: #fff8dc; border-left: 6px solid #e0a800; padding: 14px; margin-top: 12px; }
+        .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+        .tarjeta { border: 2px solid #cfd8cf; border-radius: 10px; padding: 16px; text-align: center; background: #fafffa; }
+        .emoji { font-size: 52px; }
+        .tarjeta h3 { margin: 8px 0; color: #2e5e3e; }
+        .habitat { display: inline-block; background: #e1efe4; border-radius: 12px; padding: 2px 10px; font-size: 12px; }
+        .oculta-busqueda, .oculta-habitat, .oculta-dato { display: none; }
+        #contador { font-weight: bold; color: #2e5e3e; }
+        #mensajeApadrinar { margin-top: 12px; padding: 10px; background: #e8f3ea; border-left: 5px solid #2e5e3e; }
+        .fila-form { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+        footer { background: #1f3d2a; color: #ddd; text-align: center; padding: 18px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Reino Animal: Mamíferos</h1>
+        <p>Conoce a algunos de los mamíferos más sorprendentes del planeta.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>¿Sabías que...?</h2>
+            <p>Pulsa el botón para descubrir un dato curioso sobre los mamíferos.</p>
+            <button id="btnDato">Mostrar dato curioso</button>
+            <div id="cajaDato">
+                <p id="datoCurioso">Los mamíferos alimentan a sus crías con leche.</p>
+            </div>
+        </section>
+
+        <section id="catalogo">
+            <h2>Conoce a los animales</h2>
+
+            <div class="herramientas">
+                <input type="text" id="buscador" placeholder="Buscar un animal...">
+                <span>
+                    <label><input type="radio" name="habitat" value="todos" checked> Todos</label>
+                    <label><input type="radio" name="habitat" value="sabana"> Sabana</label>
+                    <label><input type="radio" name="habitat" value="oceano"> Océano</label>
+                    <label><input type="radio" name="habitat" value="aire"> Aire</label>
+                    <label><input type="radio" name="habitat" value="andes"> Andes</label>
+                </span>
+                <span>
+                    <button id="btnMenos">A-</button>
+                    <button id="btnMas">A+</button>
+                </span>
+                <button id="btnDatos">Ocultar descripciones</button>
+            </div>
+
+            <p id="contador">Mostrando 6 animales</p>
+
+            <div class="tarjetas">
+                <article class="tarjeta" data-habitat="sabana">
+                    <div class="emoji">🦁</div>
+                    <h3>León</h3>
+                    <span class="habitat">Sabana africana</span>
+                    <p class="dato">Vive en manadas y puede dormir hasta 20 horas al día.</p>
+                </article>
+                <article class="tarjeta" data-habitat="sabana">
+                    <div class="emoji">🐘</div>
+                    <h3>Elefante africano</h3>
+                    <span class="habitat">Sabana africana</span>
+                    <p class="dato">Es el animal terrestre más grande y su embarazo dura cerca de 22 meses.</p>
+                </article>
+                <article class="tarjeta" data-habitat="sabana">
+                    <div class="emoji">🦒</div>
+                    <h3>Jirafa</h3>
+                    <span class="habitat">Sabana africana</span>
+                    <p class="dato">Su cuello mide cerca de 2 metros, pero tiene solo 7 vértebras, igual que una persona.</p>
+                </article>
+                <article class="tarjeta" data-habitat="oceano">
+                    <div class="emoji">🐬</div>
+                    <h3>Delfín</h3>
+                    <span class="habitat">Océanos</span>
+                    <p class="dato">Duerme con medio cerebro a la vez para seguir nadando y respirando.</p>
+                </article>
+                <article class="tarjeta" data-habitat="aire">
+                    <div class="emoji">🦇</div>
+                    <h3>Murciélago</h3>
+                    <span class="habitat">Casi todo el mundo</span>
+                    <p class="dato">Es el único mamífero capaz de volar de verdad.</p>
+                </article>
+                <article class="tarjeta" data-habitat="andes">
+                    <div class="emoji">🐻</div>
+                    <h3>Oso de anteojos</h3>
+                    <span class="habitat">Andes, incluida Bolivia</span>
+                    <p class="dato">Es el único oso de Sudamérica; los bolivianos lo llaman jukumari.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apadrina">
+            <h2>Apadrina un animal</h2>
+            <p>Completa el formulario para apoyar la protección de los mamíferos.</p>
+            <form id="formApadrinar">
+                <div class="fila-form">
+                    <input type="text" name="nombre" placeholder="Tu nombre" required>
+                    <input type="email" name="correo" placeholder="Tu correo" required>
+                    <select name="animal">
+                        <option>León</option>
+                        <option>Elefante africano</option>
+                        <option>Jirafa</option>
+                        <option>Delfín</option>
+                        <option>Murciélago</option>
+                        <option>Oso de anteojos</option>
+                    </select>
+                </div>
+                <button type="submit">Quiero apadrinar</button>
+            </form>
+            <div id="mensajeApadrinar">Aquí aparecerá la confirmación de tu apadrinamiento.</div>
+        </section>
+    </main>
+
+    <footer>
+        Roger Trujillo Cortina · Programación Web I · Universidad Privada del Valle
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
