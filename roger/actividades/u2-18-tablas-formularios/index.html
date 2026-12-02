@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas y formularios</title>
+</head>
+<body>
+    <!--Tablas,table,,tr(fila) td (celda) -->
+    <h2> Ejemplos tablas y formularios</h2>
+    <table border="1">
+
+
+        <!-- crear fila-->
+         <tr>
+            <td colspan="3">A</td>
+            
+         </tr>
+         <tr>
+            <td rowspan="3">D</td>
+            <td>E</td>
+            <td>F</td>
+         </tr>
+           <tr>
+            <td>G</td>
+            <td>H</td>
+         </tr>
+
+
+         
+    </table>
+
+    <!--FORMULARIOS-->
+    <!--ACTION:define dode se envia la informacion-->
+    <!--method:define que metodo utilizara para enviar la informacion(get,post,put,patch y delete)-->
+    <form action="#" method="post">
+        <label for="">Registro</label><br>
+        <input type="text"><br>
+        <label for="">Hoja de vida</label><br>
+        <textarea name="" id="">Escriba aqui..</textarea><br>
+        <label for="">Universidad</label><br>
+        <select name="" id="">
+            <option value="">Univalle</option>
+            <option value="">U.Utepsa</option>
+            <option value="">Domingo Savio</option>
+            <option value="">UPSA</option>
+        </select><br><br>
+        <!--Tipos de Inputs-->
+        <label>Contraseña</label><br>
+        <input type="password"><br>
+        <label>Email</label><br>
+        <input type="email"><br>
+        <label>Subir archivos</label><br>
+        <input type="file"><br><br>
+        <label>Texto</label><br>
+        <input type="text"><br>
+        <label>Numeros</label><br>
+        <input type="number"><br>
+        <label>Telefonos</label><br>
+        <input type="tel"><br>
+        <label>URL</label><br>
+        <input type="url"><br>
+        <label>Busquedas</label><br>
+        <input type="search"><br>
+        <label>Fecha</label><br>
+        <input type="date"><br>
+        <label>Hora</label><br>
+        <input type="time"><br>
+        <label>Fecha y hora</label><br>
+        <input type="datetime-local"><br>
+        <label>Mes</label><br>
+        <input type="month"><br>
+        <label>Semana</label><br>
+        <input type="week"><br>
+        <label>Subir Seleccionar opcion</label><br>
+        <input type="radio"><br>
+        <label>Seleccionar varias opciones</label><br>
+        <input type="checkbox"><br>
+        <label>Color</label><br>
+        <input type="color"><br>
+        <label>Control Deslizante</label><br>
+        <input type="range"><br>
+        <label>Dato Oculto</label><br>
+        <input type="hidden"><br>
+        <label>Enviar Formulario</label><br>
+        <input type="submit"><br>
+        <label>Boton</label><br>
+        <input type="button"><br>
+        <label>Boton enviar imagen</label><br>
+        <input type="image"><br>
+        <input type="reset" value="Nuevo Registro"><br><br>
+        <input type="submit" value="Enviar datos">
+
+
+    </form>
+</body>
+</html>

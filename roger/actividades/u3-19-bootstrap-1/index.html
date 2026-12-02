@@ -1,0 +1,76 @@
+    <!doctype html>
+    <html lang="es">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Bootstrap demo</title>
+        <!--enlace a los archivos css de bootstrap-->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <style>
+        #miboton {
+            background-color: aqua;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+    </style>
+
+    <body>
+        <h1>Hello, world!</h1>
+        <button type="button" class="btn btn-primary">Boton con bootstrap</button>
+        <button type="button" class="btn btn-danger">Boton rojo</button>
+        <button id="miboton">Boton sin bootstrap</button>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md" style="background-color: chartreuse;">
+                    Contenido col1
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://imagenes.businessinsider.es/files/image_990_auto/uploads/imagenes/2022/10/11/68bb75067e54d.jpeg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">El mensajero del miedo (1962)</h5>
+                            <p class="card-text">"Le lavan el cerebro a un antiguo prisionero de guerra para que se convierta en un asesino involuntario al servicio de una conspiración comunista internacional"</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md bg-warning">
+                    Contenido col2
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://imagenes.businessinsider.es/files/image_990_auto/uploads/imagenes/2022/10/11/68bf69d63cf07.jpeg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Pulp Fiction (1994)</h5>
+                            <p class="card-text">"Las vidas de dos hombres de la mafia, un boxeador, la esposa de un gangster y un par de atracadores de restaurantes se entrelazan en cuatro relatos de violencia y redención".</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md bg-danger">
+                    Contenido col3
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://imagenes.businessinsider.es/files/image_990_auto/uploads/imagenes/2022/10/11/68bf0843e6ec4.jpeg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Taxi Driver (1976)</h5>
+                            <p class="card-text"> "Un antiguo soldado mentalmente inestable trabaja como taxista nocturno en Nueva York, donde la atmósfera de decadencia impulsa su necesidad de actuar violentamente mientras intenta liberar a una prostituta de 12 años".</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+
+                    <div class="col-md bg-info-subtle">
+                        contenido col1-fil2
+                    </div>
+                    <div class="col-md bg-success-subtle">
+                        contenido col2-fil2
+                    </div>
+            </div>
+        </div>
+
+            <!--enlace a los arhivos js de bootstrap-->
+            <script src="js/bootstrap.bundle.min.js"></script>
+    </body>
+
+    </html>
