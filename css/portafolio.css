@@ -1,15 +1,32 @@
 
-:root{--pf:#4f46e5;--pf2:#06b6d4}
-body{background:#f6f7fb}
-.hero{background:linear-gradient(135deg,#312e81,#4f46e5 55%,#06b6d4);color:#fff}
-.hero .lead{color:#e0e7ff}
-.foto{width:150px;height:150px;object-fit:cover;border-radius:50%;border:5px solid rgba(255,255,255,.35)}
-.card-act{border:0;border-radius:1rem;overflow:hidden;transition:transform .2s,box-shadow .2s}
-.card-act:hover{transform:translateY(-4px);box-shadow:0 .8rem 1.6rem rgba(30,27,75,.15)!important}
-.card-act .captura{aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid #eee;background:#fff}
-.badge-u{background:#eef2ff;color:#3730a3}
-.titulo-unidad{border-left:5px solid var(--pf);padding-left:.75rem}
-.filtros .btn.active{background:var(--pf);border-color:var(--pf);color:#fff}
-.btn-pf{background:var(--pf);color:#fff}.btn-pf:hover{background:#4338ca;color:#fff}
-.card-est{border:0;border-radius:1.25rem}
-footer{background:#1e1b4b;color:#c7d2fe}
+@font-face{font-family:"Fraunces";src:url("../fonts/fraunces-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Manrope";src:url("../fonts/manrope-latin-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap}
+:root{--papel:#f4efe6;--tinta:#1c1917;--suave:#6b625a;--terra:#c2410c;--bosque:#14532d;--linea:#d9cfc0;--bs-body-font-family:"Manrope",system-ui,sans-serif}
+body{background:var(--papel);color:var(--tinta);font-family:"Manrope",system-ui,sans-serif}
+h1,h2,h3,.serif,.navbar-brand{font-family:"Fraunces",Georgia,serif;letter-spacing:-.01em}
+.barra{background:var(--papel);border-bottom:1px solid var(--linea)}
+.barra .navbar-brand{color:var(--tinta);font-weight:700}
+.barra .nav-link{color:var(--suave);font-weight:600}.barra .nav-link:hover,.barra .nav-link.active{color:var(--terra)}
+.hero{padding:4.5rem 0 3rem;border-bottom:1px solid var(--linea)}
+.hero .eyebrow{color:var(--terra);font-weight:700;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.5rem);font-weight:600;line-height:1.02}
+.hero h1 em{color:var(--bosque);font-style:italic}
+.hero .lead{color:var(--suave);max-width:620px}
+.foto{width:170px;height:210px;object-fit:cover;border-radius:999px 999px 18px 18px;border:3px solid var(--tinta);box-shadow:10px 10px 0 var(--terra)}
+.titulo-unidad{font-size:1.6rem;font-weight:600;display:flex;align-items:baseline;gap:.8rem;border-bottom:2px solid var(--tinta);padding-bottom:.5rem}
+.titulo-unidad .num{font-family:"Manrope";font-size:.8rem;font-weight:800;color:#fff;background:var(--terra);padding:.2rem .6rem;border-radius:999px}
+.card-act{background:#fffdf8;border:1px solid var(--linea);border-radius:14px;overflow:hidden;transition:border-color .2s,transform .2s}
+.card-act:hover{border-color:var(--tinta);transform:translateY(-3px)}
+.card-act .captura{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:left top;border-bottom:1px solid var(--linea);filter:saturate(.9)}
+@media(min-width:992px){.card-act{flex-direction:row}.card-act .captura{width:42%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--linea)}}
+.card-act .card-title{font-weight:600}
+.badge-u{background:transparent;color:var(--bosque);border:1px solid var(--bosque);font-weight:700;border-radius:999px}
+.btn-pf{background:var(--tinta);color:var(--papel);border-radius:999px;padding:.35rem 1rem;font-weight:700}
+.btn-pf:hover{background:var(--terra);color:#fff}
+.card-act .btn-outline-secondary{border-radius:999px}
+.filtros .btn{border-radius:999px;border:1px solid var(--tinta);color:var(--tinta);font-weight:700;background:transparent}
+.filtros .btn.active,.filtros .btn:hover{background:var(--tinta);color:var(--papel)}
+.card-est{background:#fffdf8;border:1px solid var(--linea);border-radius:18px}
+.unidad-mini{border-top:3px solid var(--tinta);padding-top:.6rem}
+.unidad-mini b{font-family:"Fraunces";font-size:1.6rem;color:var(--terra)}
+footer{border-top:1px solid var(--linea);color:var(--suave)}
