@@ -1,0 +1,47 @@
+#EncabezadoDesc {
+    color: darkred;
+    background-color: lightgray;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.encabezadoAuto {
+    color: white;
+    background-color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#DetalleAuto1 {
+    color: white;
+    background-color: firebrick;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#DetalleAuto2 {
+    color: midnightblue;
+    background-color: lightsteelblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#DetalleAuto3 {
+    color: black;
+    background-color: gold;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#DetalleAuto4 {
+    color: darkgreen;
+    background-color: honeydew;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 16px;
+}

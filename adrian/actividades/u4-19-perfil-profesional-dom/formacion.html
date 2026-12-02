@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Formación académica | Valeria Montenegro</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container"><a class="navbar-brand" href="index.html">Valeria Montenegro</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="formacion.html">Formación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-5">
+        <h1 class="h2 titulo mb-4">Formación académica</h1>
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <ol class="list-group list-group-numbered mb-4">
+                    <li class="list-group-item">Ingeniería en Sistemas Informáticos, Universidad Tecnológica del Oriente
+                        (2017 a 2022)</li>
+                    <li class="list-group-item">Diplomado en Seguridad Ofensiva (2023)</li>
+                    <li class="list-group-item">Certificación CompTIA Security+ (2023)</li>
+                </ol>
+                <div class="card flex-row overflow-hidden"><img src="img/certificado-ingles.jpg" class="w-50"
+                        alt="Certificado de inglés">
+                    <div class="card-body">
+                        <h2 class="h6">Inglés C1</h2>
+                        <p class="small mb-0">Certificación de nivel avanzado, 2021.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="panel p-4">
+                    <h2 class="h5">Cursos complementarios</h2>
+                    <ul id="listaCursos" class="list-group mb-3">
+                        <li class="list-group-item d-flex justify-content-between">Análisis de malware básico <button
+                                class="btn btn-sm btn-vino quitar">Eliminar</button></li>
+                        <li class="list-group-item d-flex justify-content-between">Hacking ético con Kali Linux <button
+                                class="btn btn-sm btn-vino quitar">Eliminar</button></li>
+                    </ul>
+                    <form id="formCurso" class="input-group"><input id="nuevoCurso" class="form-control"
+                            placeholder="Nombre del curso" aria-label="Nombre del curso"><button
+                            class="btn btn-vino">Agregar curso</button></form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="text-center py-4 mt-5 small">Perfil ficticio elaborado con fines académicos para Programación Web
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

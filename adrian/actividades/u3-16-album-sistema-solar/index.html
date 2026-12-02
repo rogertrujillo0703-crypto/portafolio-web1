@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Álbum visual del Sistema Solar - Proyecto Univalle">
+    <title>Sistema Solar - Álbum</title>
+
+    <!-- Bootstrap CSS local -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            user-select: none;
+        }
+        body {
+            background-color: #05061a;
+        }
+        .navbar, footer {
+            background-color: #0b0c2a !important;
+        }
+        .album {
+            padding: 60px 0;
+            background-color: #0e1030;
+        }
+        h1, .lead, footer p {
+            color: #f1f1f1;
+        }
+        .card {
+            background-color: #16183d;
+            border: none;
+        }
+        .card-text {
+            color: #d6d6d6;
+        }
+        .card img {
+            height: 220px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="collapse bg-dark" id="navbarHeader">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-md-7 py-4">
+                        <h4 class="text-white">Sobre este proyecto</h4>
+                        <p class="text-body-secondary">
+                            Recorrido visual por algunos de los cuerpos más representativos de nuestro Sistema Solar, 
+                            maquetado con el sistema de rejillas de Bootstrap 5.
+                        </p>
+                    </div>
+                    <div class="col-sm-4 offset-md-1 py-4">
+                        <h4 class="text-white">Datos del proyecto</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white">Estudiante: Luis Adrian Mejia Contreras</a></li>
+                            <li><a href="#" class="text-white">Materia: Programación Web</a></li>
+                            <li><a href="#" class="text-white">Univalle</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="navbar navbar-dark shadow-sm">
+            <div class="container">
+                <a href="#" class="navbar-brand d-flex align-items-center">
+                    <strong>🌌 Sistema Solar</strong>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-5 text-center container">
+            <div class="row py-lg-5">
+                <div class="col-lg-8 col-md-10 mx-auto">
+                    <h1 class="fw-bold">Explorando el Sistema Solar</h1>
+                    <p class="lead">
+                        Un recorrido por cinco de los cuerpos más fascinantes que orbitan nuestro Sol, 
+                        desde el pequeño Mercurio hasta el gigante Júpiter.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="album">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <img src="img/imagen1.jpg" class="card-img-top" alt="Mercurio">
+                            <div class="card-body">
+                                <h5 class="card-title text-white">Mercurio</h5>
+                                <p class="card-text">El planeta más cercano al Sol y el más pequeño del sistema solar, con temperaturas extremas entre el día y la noche.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-light">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-light">Compartir</button>
+                                    </div>
+                                    <small class="text-body-secondary">Planeta 1</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <img src="img/imagen2.jpg" class="card-img-top" alt="Venus">
+                            <div class="card-body">
+                                <h5 class="card-title text-white">Venus</h5>
+                                <p class="card-text">El planeta más caliente del sistema solar debido a su densa atmósfera de dióxido de carbono.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-light">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-light">Compartir</button>
+                                    </div>
+                                    <small class="text-body-secondary">Planeta 2</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <img src="img/imagen3.jpg" class="card-img-top" alt="Tierra">
+                            <div class="card-body">
+                                <h5 class="card-title text-white">Tierra</h5>
+                                <p class="card-text">Nuestro hogar, el único planeta conocido que alberga vida, con un 71% de su superficie cubierta de agua.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-light">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-light">Compartir</button>
+                                    </div>
+                                    <small class="text-body-secondary">Planeta 3</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <img src="img/imagen4.jpg" class="card-img-top" alt="Marte">
+                            <div class="card-body">
+                                <h5 class="card-title text-white">Marte</h5>
+                                <p class="card-text">Conocido como el "planeta rojo" por el óxido de hierro en su superficie; alberga el monte más alto del sistema solar.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-light">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-light">Compartir</button>
+                                    </div>
+                                    <small class="text-body-secondary">Planeta 4</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <img src="img/imagen5.jpg" class="card-img-top" alt="Júpiter">
+                            <div class="card-body">
+                                <h5 class="card-title text-white">Júpiter</h5>
+                                <p class="card-text">El planeta más grande del sistema solar, famoso por su Gran Mancha Roja, una tormenta más grande que la Tierra.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-light">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-light">Compartir</button>
+                                    </div>
+                                    <small class="text-body-secondary">Planeta 5</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-body-secondary py-5">
+        <div class="container">
+            <p class="float-end mb-1">
+                <a href="#">Volver arriba</a>
+            </p>
+            <p class="mb-1">Sistema Solar — Proyecto de ejemplo basado en Bootstrap 5.3 (Album)</p>
+            <p class="mb-0">Estudiante: Luis Adrian Mejia Contreras · Materia: Programación Web · Univalle</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS local -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
