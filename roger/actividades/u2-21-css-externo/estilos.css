@@ -1,0 +1,49 @@
+/*aqui colocamos puro reglas CSS*/
+/*utilizamos selectores para aplicar reglas css al html*/
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+/* Encabezado de la tabla (Producto / Descripcion) */
+.titulo1 {
+    color: blueviolet;
+    background-color: aqua;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Celda que contiene la imagen del producto */
+.t {
+    text-align: center;
+    padding: 10px;
+}
+
+/* Celda de texto con la descripcion del producto */
+.descripcion {
+    color: darkslategray;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    text-align: justify;
+    padding: 10px;
+}
+
+/* Variacion 1: filas pares (2da y 4ta fila) */
+.fila-par {
+    background-color: burlywood;
+}
+
+/* Variacion 2: filas impares (3ra fila) */
+.fila-impar {
+    background-color: lightcyan;
+}
+
+/* Variacion al pasar el mouse por encima de cualquier fila de producto */
+tr.fila-par:hover,
+tr.fila-impar:hover {
+    background-color: khaki;
+}
