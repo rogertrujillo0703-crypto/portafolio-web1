@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Top Videojuegos 2026</title>
+    <!-- Bootstrap 5.3.8 (archivos locales) -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .carousel-item img { height: 460px; object-fit: cover; }
+        @media (max-width: 767.98px) {
+            .carousel-item img { height: 260px; }
+        }
+    </style>
+</head>
+<body>
+<!--Roger  Trujillo-->
+
+<header id="inicio">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">🎮 Top Juegos 2026</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destacados">Destacados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#top6">Top 6</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#enlaces">Enlaces</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-body-tertiary py-5 text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <h1 class="display-4 fw-bold">Los videojuegos de 2026</h1>
+                    <p class="lead mb-0">Los títulos mejor valorados y de los que más se habla este año.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="destacados" class="container my-5">
+        <h2 class="mb-4 text-center">Juegos destacados</h2>
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-10">
+                <div id="carouselJuegos" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselJuegos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselJuegos" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselJuegos" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#carouselJuegos" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#carouselJuegos" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                    </div>
+                    <div class="carousel-inner rounded shadow">
+                        <div class="carousel-item active">
+                            <img src="img/img1.jpg" class="d-block w-100" alt="Forza Horizon 6">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                <h3>Forza Horizon 6</h3>
+                                <p>Carreras de mundo abierto.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/img2.jpg" class="d-block w-100" alt="Resident Evil Requiem">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                <h3>Resident Evil Requiem</h3>
+                                <p>Survival horror de Capcom.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/img3.jpg" class="d-block w-100" alt="Pokémon Pokopia">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                <h3>Pokémon Pokopia</h3>
+                                <p>Simulación de vida para Switch 2.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/img4.jpg" class="d-block w-100" alt="007 First Light">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                <h3>007 First Light</h3>
+                                <p>Acción y espionaje de IO Interactive.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/img5.jpg" class="d-block w-100" alt="Grand Theft Auto VI">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                <h3>Grand Theft Auto VI</h3>
+                                <p>El lanzamiento más esperado del año.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselJuegos" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselJuegos" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="top6" class="container my-5">
+        <h2 class="mb-1 text-center">Top 6 de 2026</h2>
+        <p class="text-center text-body-secondary mb-4">Metascore de Metacritic al 1 de julio de 2026.</p>
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <span class="badge text-bg-primary">Carreras</span>
+                        <span class="badge text-bg-success">Metascore 90</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title h5">Forza Horizon 6</h3>
+                        <p class="card-text">Nueva entrega de la saga de carreras de mundo abierto, una de las mejor puntuadas del año.</p>
+                        <dl class="mb-0">
+                            <dt>Estudio</dt><dd>Playground Games</dd>
+                            <dt>Lanzamiento</dt><dd><time datetime="2026-05">Mayo de 2026</time></dd>
+                            <dt>Plataformas</dt><dd>PC y Xbox Series X|S (PS5 más adelante en 2026)</dd>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <span class="badge text-bg-primary">Aventura de acción</span>
+                        <span class="badge text-bg-success">Metascore 90</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title h5">Mina the Hollower</h3>
+                        <p class="card-text">Aventura de acción con estética retro y mucha exploración, del estudio de Shovel Knight.</p>
+                        <dl class="mb-0">
+                            <dt>Estudio</dt><dd>Yacht Club Games</dd>
+                            <dt>Lanzamiento</dt><dd><time datetime="2026-05-29">29 de mayo de 2026</time></dd>
+                            <dt>Plataformas</dt><dd>PC, PS5, Xbox Series X, Switch y Switch 2</dd>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <span class="badge text-bg-primary">Survival horror</span>
+                        <span class="badge text-bg-success">Metascore 89</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title h5">Resident Evil Requiem</h3>
+                        <p class="card-text">Regreso de la saga de terror de Capcom, muy comentado desde su estreno.</p>
+                        <dl class="mb-0">
+                            <dt>Estudio</dt><dd>Capcom</dd>
+                            <dt>Lanzamiento</dt><dd><time datetime="2026-02-27">27 de febrero de 2026</time></dd>
+                            <dt>Plataformas</dt><dd>PC, PS5, Xbox Series X|S y Switch 2</dd>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <span class="badge text-bg-primary">Simulación de vida</span>
+                        <span class="badge text-bg-success">Metascore 89</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title h5">Pokémon Pokopia</h3>
+                        <p class="card-text">Juego relajado de construir y convivir con Pokémon, exclusivo de Nintendo.</p>
+                        <dl class="mb-0">
+                            <dt>Estudio</dt><dd>Koei Tecmo y Game Freak</dd>
+                            <dt>Lanzamiento</dt><dd><time datetime="2026-03-05">5 de marzo de 2026</time></dd>
+                            <dt>Plataformas</dt><dd>Nintendo Switch 2</dd>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <span class="badge text-bg-primary">Acción y espionaje</span>
+                        <span class="badge text-bg-success">Metascore 87</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title h5">007 First Light</h3>
+                        <p class="card-text">Historia de origen de James Bond como espía novato.</p>
+                        <dl class="mb-0">
+                            <dt>Estudio</dt><dd>IO Interactive</dd>
+                            <dt>Lanzamiento</dt><dd><time datetime="2026-05-27">27 de mayo de 2026</time></dd>
+                            <dt>Plataformas</dt><dd>PC, PS5 y Xbox Series X|S</dd>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <span class="badge text-bg-primary">Mundo abierto</span>
+                        <span class="badge text-bg-secondary">Sin reseñas aún</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title h5">Grand Theft Auto VI</h3>
+                        <p class="card-text">El juego más esperado del año; todavía no sale, por eso no tiene puntuación.</p>
+                        <dl class="mb-0">
+                            <dt>Estudio</dt><dd>Rockstar Games</dd>
+                            <dt>Lanzamiento</dt><dd><time datetime="2026-11-19">19 de noviembre de 2026</time></dd>
+                            <dt>Plataformas</dt><dd>PS5 y Xbox Series X|S (PC sin fecha confirmada)</dd>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto" class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-7">
+                <h2 class="mb-4 text-center">Contacto</h2>
+                <div id="mensajeOk" class="alert alert-success d-none" role="alert">¡Gracias! Tu mensaje fue enviado.</div>
+                <form id="formContacto" class="card card-body shadow-sm">
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Correo electrónico</label>
+                        <input type="email" class="form-control" id="correo" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="asunto" class="form-label">Asunto</label>
+                        <select class="form-select" id="asunto">
+                            <option>Opinión sobre un juego</option>
+                            <option>Sugerir un juego</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-dark">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="enlaces" class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-12 col-md-6">
+                <h2 class="h5">Enlaces sobre los mejores juegos de 2026</h2>
+                <ul class="list-unstyled mb-0">
+                    <li><a class="link-light" href="https://www.metacritic.com/pictures/best-video-games-of-2026-at-midyear/" target="_blank" rel="noopener">Metacritic: mejores juegos de 2026 a mitad de año</a></li>
+                    <li><a class="link-light" href="https://www.gamespot.com/gallery/the-best-games-of-2026/2900-7436/" target="_blank" rel="noopener">GameSpot: los mejores juegos de 2026</a></li>
+                    <li><a class="link-light" href="https://www.gamesradar.com/best-games-of-2026/" target="_blank" rel="noopener">GamesRadar: los mejores juegos de 2026</a></li>
+                    <li><a class="link-light" href="https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544/" target="_blank" rel="noopener">Rolling Stone: mejores videojuegos de 2026</a></li>
+                    <li><a class="link-light" href="https://www.npr.org/2026/07/21/nx-s1-5897567/best-games-2026-npr" target="_blank" rel="noopener">NPR: mejores juegos de 2026</a></li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-6">
+                <h2 class="h5">Datos del estudiante</h2>
+                <p class="mb-1">Roger Trujillo Cortina</p>
+                <p class="mb-1">Programación Web I</p>
+                <p class="mb-0">Universidad Privada del Valle</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+    document.getElementById('formContacto').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('mensajeOk').classList.remove('d-none');
+        this.reset();
+    });
+</script>
+</body>
+</html>
