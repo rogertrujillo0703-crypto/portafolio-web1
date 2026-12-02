@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Document</title>
+<style>
+    body {
+        font-family: Georgia, "Times New Roman", serif;
+        margin: 0;
+        padding: 0;
+        background-color: white;
+    }
+
+    h1 {
+        background-color: cyan;
+        color: blue;
+        margin: 0;
+        padding: 8px 10px;
+        font-size: 28px;
+    }
+
+    h2 {
+        background-color: blue;
+        color: white;
+        margin: 15px 0 0 0;
+        padding: 6px 10px;
+        font-size: 20px;
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    th {
+        background-color: green;
+        color: yellow;
+        text-align: left;
+        padding: 6px 10px;
+        border: 1px solid black;
+        font-size: 20px;
+    }
+
+    td {
+        background-color: darkred;
+        color: black;
+        padding: 10px;
+        border: 1px solid black;
+        vertical-align: top;
+        font-size: 17px;
+    }
+
+    .selector-col {
+        width: 25%;
+    }
+
+    .caja-numeros {
+        display: inline-block;
+        background-color: darkred;
+        border: 1px solid black;
+        padding: 4px 8px;
+        margin: 10px 0 0 5px;
+        color: yellow;
+        font-weight: bold;
+    }
+
+    .contenedor-numeros {
+        margin-left: 5px;
+    }
+
+    input[type="text"] {
+        display: block;
+        background-color: burlywood;
+        color: red;
+        border: 1px solid black;
+        padding: 8px;
+        margin: 5px;
+        width: 200px;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+    <h1>Incluyendo CSS al HTML</h1>
+
+    <h2>Tabla de poemas</h2>
+
+    <table>
+        <tr>
+            <th>POEMA</th>
+            <th class="selector-col">SELECTOR</th>
+        </tr>
+        <tr>
+            <td>
+                Todavía tengo casi todos mis dientes casi todos mis cabellos y
+                poquísimas canas puedo hacer y deshacer el amor trepar una
+                escalera de dos en dos y correr cuarenta metros detrás del
+                ómnibus o sea que no debería sentirme viejo pero el grave
+                problema es que antes no me fijaba en estos detalles.
+            </td>
+            <td class="selector-col">&nbsp;</td>
+        </tr>
+    </table>
+
+    <div class="contenedor-numeros">
+        <span class="caja-numeros">1&nbsp;&nbsp;2</span>
+    </div>
+    <div class="contenedor-numeros">
+        <span class="caja-numeros">1&nbsp;&nbsp;2</span>
+    </div>
+
+    <input type="text" value="texto ejemplo">
+    <input type="text" value="otro input">
+    <input type="text" value="otro input">
+
+</body>
+</html>

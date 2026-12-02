@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Color en HTML y CSS</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #222;
+    }
+
+    .caja {
+        width: 220px;
+        padding: 15px;
+        margin: 10px auto;
+        border-radius: 8px;
+        text-align: center;
+        font-weight: bold;
+        color: white;
+    }
+
+    /* 1. Color por NOMBRE (named color) */
+    .por-nombre {
+        background-color: tomato;
+    }
+
+    /* 2. Color en HEXADECIMAL */
+    .por-hex {
+        background-color: #3B82F6;
+    }
+
+    /* 3. Color en RGB */
+    .por-rgb {
+        background-color: rgb(34, 139, 34);
+    }
+
+    /* 4. Color en RGBA (con transparencia) */
+    .por-rgba {
+        background-color: rgba(128, 0, 128, 0.6);
+    }
+
+    /* 5. Color en HSL */
+    .por-hsl {
+        background-color: hsl(45, 100%, 50%);
+        color: #333;
+    }
+</style>
+</head>
+<body>
+
+    <h1>Formas de aplicar color en CSS</h1>
+
+    <div class="caja por-nombre">Named color: tomato</div>
+    <div class="caja por-hex">Hexadecimal: #3B82F6</div>
+    <div class="caja por-rgb">RGB: rgb(34, 139, 34)</div>
+    <div class="caja por-rgba">RGBA: rgba(128, 0, 128, 0.6)</div>
+    <div class="caja por-hsl">HSL: hsl(45, 100%, 50%)</div>
+
+</body>
+</html>
