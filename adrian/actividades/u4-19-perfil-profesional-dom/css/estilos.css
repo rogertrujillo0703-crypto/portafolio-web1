@@ -1,0 +1,134 @@
+:root,
+[data-bs-theme=dark] {
+    --vino: #6e1330;
+    --vino-claro: #c04468;
+    --bronce: #b08d57;
+    --bs-body-bg: #000;
+    --bs-body-bg-rgb: 0, 0, 0;
+    --bs-body-color: #e9e3e0;
+    --bs-border-color: #2e2328;
+    --bs-secondary-bg: #1c1418;
+    --bs-tertiary-bg: #150f12
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.65
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 700
+}
+
+.navbar {
+    background: #000;
+    border-bottom: 2px solid var(--vino)
+}
+
+.navbar-brand {
+    color: #e9e3e0
+}
+
+.nav-link {
+    color: #b9aeb2
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #fff;
+    box-shadow: inset 0 -2px var(--vino-claro)
+}
+
+.btn-vino {
+    background: var(--vino);
+    border-color: var(--vino);
+    color: #fff
+}
+
+.btn-vino:hover,
+.btn-vino:focus-visible {
+    background: #8c1a3f;
+    border-color: #8c1a3f;
+    color: #fff
+}
+
+.hero {
+    padding: 4.5rem 0;
+    background: linear-gradient(100deg, rgba(0, 0, 0, .9), rgba(110, 19, 48, .75)), url(../img/portada.jpg) center/cover
+}
+
+.foto {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--bronce)
+}
+
+.titulo {
+    border-left: 4px solid var(--vino-claro);
+    padding-left: .8rem
+}
+
+.panel {
+    background: var(--bs-secondary-bg);
+    border-left: 4px solid var(--vino);
+    border-radius: .25rem
+}
+
+.card {
+    --bs-card-bg: var(--bs-tertiary-bg);
+    --bs-card-border-color: var(--bs-border-color)
+}
+
+.card img {
+    object-fit: cover
+}
+
+.card-img-top {
+    height: 190px
+}
+
+.progress-bar {
+    background: var(--vino-claro)
+}
+
+.accordion {
+    --bs-accordion-bg: var(--bs-tertiary-bg)
+}
+
+.resaltado {
+    background: var(--bronce) !important;
+    color: #000 !important
+}
+
+.img-faltante {
+    background: var(--vino);
+    min-height: 160px;
+    display: block
+}
+
+blockquote {
+    border-color: var(--bronce) !important;
+    font-family: Georgia, serif
+}
+
+footer {
+    border-top: 2px solid var(--vino);
+    color: #8d8186
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        transition: none !important
+    }
+}

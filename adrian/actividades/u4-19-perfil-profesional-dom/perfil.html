@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Perfil profesional | Valeria Montenegro</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container"><a class="navbar-brand" href="index.html">Valeria Montenegro</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="perfil.html">Perfil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-5">
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <h1 class="h2 titulo mb-4">Perfil profesional</h1>
+                <p>Soy ingeniera en sistemas con cuatro años en seguridad defensiva y ofensiva. Empecé en un centro de
+                    operaciones de seguridad, aprendí a leer alertas de verdad y hoy audito aplicaciones antes de que
+                    lleguen a producción.</p>
+                <p>Creo que la seguridad funciona cuando el equipo de desarrollo la entiende. Por eso escribo informes
+                    con pasos concretos de corrección y doy talleres internos.</p>
+                <blockquote class="blockquote border-start ps-3 my-4">
+                    <p class="mb-0">Un hallazgo sin plan de corrección es solo una mala noticia.</p>
+                </blockquote>
+                <div class="accordion" id="acc">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse"
+                                data-bs-target="#a0">Seguridad ofensiva</button></h2>
+                        <div id="a0" class="accordion-collapse collapse show" data-bs-parent="#acc">
+                            <div class="accordion-body">Pruebas de penetración web y de red, con informes técnicos y
+                                resumen ejecutivo.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button collapsed"
+                                data-bs-toggle="collapse" data-bs-target="#a1">Respuesta a incidentes</button></h2>
+                        <div id="a1" class="accordion-collapse collapse" data-bs-parent="#acc">
+                            <div class="accordion-body">Contención, análisis forense básico y lecciones aprendidas
+                                documentadas.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button collapsed"
+                                data-bs-toggle="collapse" data-bs-target="#a2">Formación interna</button></h2>
+                        <div id="a2" class="accordion-collapse collapse" data-bs-parent="#acc">
+                            <div class="accordion-body">Talleres sobre phishing, contraseñas y desarrollo seguro para
+                                personal no técnico.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="panel p-4">
+                    <h2 class="h5 mb-3">Habilidades</h2>
+                    <div class="mb-2 small">Análisis de logs y SIEM</div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" style="width:90%"></div>
+                    </div>
+                    <div class="mb-2 small">Pruebas de penetración web</div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" style="width:80%"></div>
+                    </div>
+                    <div class="mb-2 small">Python para automatización</div>
+                    <div class="progress mb-4">
+                        <div class="progress-bar" style="width:85%"></div>
+                    </div>
+                    <div id="insignias" class="mb-3"><span class="badge text-bg-secondary">Wireshark</span> <span
+                            class="badge text-bg-secondary">Burp Suite</span> <span
+                            class="badge text-bg-secondary">Nmap</span> <span
+                            class="badge text-bg-secondary">Splunk</span> <span
+                            class="badge text-bg-secondary">Linux</span> <span
+                            class="badge text-bg-secondary">Docker</span></div>
+                    <button id="btnAdd" class="btn btn-sm btn-vino">Resaltar</button> <button id="btnRem"
+                        class="btn btn-sm btn-outline-light">Quitar resaltado</button> <button id="btnTog"
+                        class="btn btn-sm btn-outline-light">Alternar</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="text-center py-4 mt-5 small">Perfil ficticio elaborado con fines académicos para Programación Web
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

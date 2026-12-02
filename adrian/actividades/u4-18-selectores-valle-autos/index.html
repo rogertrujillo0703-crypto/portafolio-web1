@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valle Autos - Concesionaria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <nav class="barra">
+      <h1 id="marca">VALLE<span>AUTOS</span></h1>
+      <p class="lema">Tu próximo auto empieza aquí</p>
+    </nav>
+
+    <div class="hero-contenido">
+      <h2>Encuentra el auto perfecto</h2>
+      <p>Busca por modelo o marca, filtra por tipo y cotiza al instante.</p>
+
+      <div class="caja-buscador">
+        <input type="text" id="buscador" placeholder="Busca un modelo o marca (ej: Hilux, Toyota, Mustang)...">
+        <button id="btnLimpiar">Limpiar</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel-filtros">
+      <div class="grupo">
+        <h3 class="titulo-filtro">Tipo de vehículo</h3>
+        <div class="filtros">
+          <button class="filtro activo" data-tipo="todos">Todos</button>
+          <button class="filtro" data-tipo="sedan">Sedán</button>
+          <button class="filtro" data-tipo="suv">SUV</button>
+          <button class="filtro" data-tipo="pickup">Pickup</button>
+          <button class="filtro" data-tipo="deportivo">Deportivo</button>
+        </div>
+      </div>
+
+      <div class="grupo">
+        <h3 class="titulo-filtro">Marca</h3>
+        <div class="marcas">
+          <label><input type="checkbox" name="marca" value="Toyota" checked> Toyota</label>
+          <label><input type="checkbox" name="marca" value="Nissan" checked> Nissan</label>
+          <label><input type="checkbox" name="marca" value="Ford" checked> Ford</label>
+          <label><input type="checkbox" name="marca" value="Chevrolet" checked> Chevrolet</label>
+          <label><input type="checkbox" name="marca" value="Mazda" checked> Mazda</label>
+          <label><input type="checkbox" name="marca" value="Honda" checked> Honda</label>
+          <label><input type="checkbox" name="marca" value="Porsche" checked> Porsche</label>
+        </div>
+      </div>
+
+      <div class="grupo">
+        <h3 class="titulo-filtro">Ordenar por</h3>
+        <select id="orden">
+          <option value="ninguno">Sin orden</option>
+          <option value="menor">Precio: menor a mayor</option>
+          <option value="mayor">Precio: mayor a menor</option>
+          <option value="nombre">Nombre (A - Z)</option>
+        </select>
+      </div>
+    </section>
+
+    <p id="contador"></p>
+
+    <section class="catalogo" id="catalogo">
+
+      <article class="auto" data-tipo="sedan" data-marca="Toyota" data-precio="22000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2019_Toyota_Corolla_Icon_Tech_VVT-i_Hybrid_1.8.jpg?width=600" alt="Toyota Corolla">
+        <div class="info">
+          <span class="etiqueta">Sedán</span>
+          <h3>Toyota Corolla</h3>
+          <p class="marca-texto">Toyota</p>
+          <p class="detalle">Motor 1.8L - Automático - 5 plazas</p>
+          <p class="precio">$ 22000</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="sedan" data-marca="Honda" data-precio="24500">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2022_Honda_Civic_Sport_front.jpg?width=600" alt="Honda Civic">
+        <div class="info">
+          <span class="etiqueta">Sedán</span>
+          <h3>Honda Civic</h3>
+          <p class="marca-texto">Honda</p>
+          <p class="detalle">Motor 2.0L - Automático - 5 plazas</p>
+          <p class="precio">$ 24500</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="sedan" data-marca="Nissan" data-precio="19500">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2020_Nissan_Sentra_SR_front.jpg?width=600" alt="Nissan Sentra">
+        <div class="info">
+          <span class="etiqueta">Sedán</span>
+          <h3>Nissan Sentra</h3>
+          <p class="marca-texto">Nissan</p>
+          <p class="detalle">Motor 2.0L - Automático - 5 plazas</p>
+          <p class="precio">$ 19500</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="suv" data-marca="Mazda" data-precio="31000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2017_Mazda_CX-5_front.jpg?width=600" alt="Mazda CX-5">
+        <div class="info">
+          <span class="etiqueta">SUV</span>
+          <h3>Mazda CX-5</h3>
+          <p class="marca-texto">Mazda</p>
+          <p class="detalle">Motor 2.5L - AWD - 5 plazas</p>
+          <p class="precio">$ 31000</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="suv" data-marca="Toyota" data-precio="85000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016_Toyota_Land_Cruiser_Prado_front.jpg?width=600" alt="Toyota Land Cruiser Prado">
+        <div class="info">
+          <span class="etiqueta">SUV</span>
+          <h3>Toyota Land Cruiser Prado</h3>
+          <p class="marca-texto">Toyota</p>
+          <p class="detalle">Motor 2.8L Diésel - 4x4 - 7 plazas</p>
+          <p class="precio">$ 85000</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="suv" data-marca="Chevrolet" data-precio="28500">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2019_Chevrolet_Equinox_front.jpg?width=600" alt="Chevrolet Equinox">
+        <div class="info">
+          <span class="etiqueta">SUV</span>
+          <h3>Chevrolet Equinox</h3>
+          <p class="marca-texto">Chevrolet</p>
+          <p class="detalle">Motor 1.5L Turbo - 5 plazas</p>
+          <p class="precio">$ 28500</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="pickup" data-marca="Toyota" data-precio="42000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016_Toyota_Hilux_Invincible_front.jpg?width=600" alt="Toyota Hilux">
+        <div class="info">
+          <span class="etiqueta">Pickup</span>
+          <h3>Toyota Hilux</h3>
+          <p class="marca-texto">Toyota</p>
+          <p class="detalle">Motor 2.8L Diésel - 4x4 - Doble cabina</p>
+          <p class="precio">$ 42000</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="pickup" data-marca="Ford" data-precio="45000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2019_Ford_Ranger_Wildtrak_front.jpg?width=600" alt="Ford Ranger">
+        <div class="info">
+          <span class="etiqueta">Pickup</span>
+          <h3>Ford Ranger</h3>
+          <p class="marca-texto">Ford</p>
+          <p class="detalle">Motor 2.0L Biturbo Diésel - 4x4</p>
+          <p class="precio">$ 45000</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="deportivo" data-marca="Ford" data-precio="55000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2018_Ford_Mustang_GT_front.jpg?width=600" alt="Ford Mustang GT">
+        <div class="info">
+          <span class="etiqueta">Deportivo</span>
+          <h3>Ford Mustang GT</h3>
+          <p class="marca-texto">Ford</p>
+          <p class="detalle">Motor 5.0L V8 - 450 HP</p>
+          <p class="precio">$ 55000</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="deportivo" data-marca="Chevrolet" data-precio="52000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016_Chevrolet_Camaro_SS_front.jpg?width=600" alt="Chevrolet Camaro SS">
+        <div class="info">
+          <span class="etiqueta">Deportivo</span>
+          <h3>Chevrolet Camaro SS</h3>
+          <p class="marca-texto">Chevrolet</p>
+          <p class="detalle">Motor 6.2L V8 - 455 HP</p>
+          <p class="precio">$ 52000</p>
+        </div>
+      </article>
+
+      <article class="auto" data-tipo="deportivo" data-marca="Porsche" data-precio="120000">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2019_Porsche_911_Carrera_S_front.jpg?width=600" alt="Porsche 911 Carrera">
+        <div class="info">
+          <span class="etiqueta">Deportivo</span>
+          <h3>Porsche 911 Carrera</h3>
+          <p class="marca-texto">Porsche</p>
+          <p class="detalle">Motor 3.0L Biturbo - 385 HP</p>
+          <p class="precio">$ 120000</p>
+        </div>
+      </article>
+
+    </section>
+
+    <p id="sinResultados" class="sin-resultados">No encontramos autos con esa búsqueda. Prueba con otro nombre o marca.</p>
+
+    <section class="cotizador">
+      <h2>Cotizador</h2>
+
+      <div class="fila-cot">
+        <div>
+          <label for="modelo">Modelo:</label>
+          <select id="modelo">
+            <option value="22000">Toyota Corolla</option>
+            <option value="24500">Honda Civic</option>
+            <option value="19500">Nissan Sentra</option>
+            <option value="31000">Mazda CX-5</option>
+            <option value="85000">Toyota Land Cruiser Prado</option>
+            <option value="28500">Chevrolet Equinox</option>
+            <option value="42000">Toyota Hilux</option>
+            <option value="45000">Ford Ranger</option>
+            <option value="55000">Ford Mustang GT</option>
+            <option value="52000">Chevrolet Camaro SS</option>
+            <option value="120000">Porsche 911 Carrera</option>
+          </select>
+        </div>
+
+        <div>
+          <p class="etiqueta-cot">Color:</p>
+          <label class="radio"><input type="radio" name="color" value="0"> Blanco (+$0)</label>
+          <label class="radio"><input type="radio" name="color" value="500"> Negro (+$500)</label>
+          <label class="radio"><input type="radio" name="color" value="800"> Rojo (+$800)</label>
+          <label class="radio"><input type="radio" name="color" value="600"> Gris (+$600)</label>
+        </div>
+      </div>
+
+      <button id="btnCotizar">Cotizar</button>
+      <p id="resultado"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Valle Autos 2026 - Santa Cruz, Bolivia</p>
+    <p class="nota">Proyecto académico. Precios referenciales, imágenes de Wikimedia Commons.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
