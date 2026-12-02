@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Universitario - Univalle</title>
+    <!-- Vinculo al CSS de Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+    <!-- 1. HEADER Y NAVBAR (Menú con 5 opciones) -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">TechUnivalle</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#carrusel">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#datos">Tecnologías</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre-mi">Estudiante</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main style="margin-top: 70px;">
+
+        <!-- 2. CARRUSEL (5 imágenes locales) -->
+        <section id="carrusel" class="container my-4">
+            <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+                <div class="carousel-inner rounded shadow">
+                    <div class="carousel-item active">
+                        <img src="img/slide1.jpg" class="d-block w-100" alt="Banner principal tecnología" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Innovación Tecnológica</h5>
+                            <p>Explorando el futuro del desarrollo de software.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/slide2.jpg" class="d-block w-100" alt="Setup de desarrollo" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Entorno de Trabajo</h5>
+                            <p>Espacios optimizados para la programación eficiente.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/slide3.jpg" class="d-block w-100" alt="Redes y servidores" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Redes y Conectividad</h5>
+                            <p>Infraestructura robusta para sistemas distribuidos.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/slide4.jpg" class="d-block w-100" alt="Colaboración en equipo" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Trabajo en Equipo</h5>
+                            <p>Soluciones colaborativas y metodologías ágiles.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/slide5.jpg" class="d-block w-100" alt="Inteligencia Artificial" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Inteligencia Artificial</h5>
+                            <p>Algoritmos avanzados aplicados a la resolución de problemas.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. SECCIÓN DE TARJETAS (6 cards de diferentes datos usando Grid System) -->
+        <section id="datos" class="container my-5">
+            <h2 class="text-center mb-4">Áreas de Estudio y Datos</h2>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Estructuras de Datos</h5>
+                            <p class="card-text">Implementación eficiente en C++ de pilas, colas, árboles y grafos para optimización de algoritmos.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Redes de Computadoras</h5>
+                            <p class="card-text">Configuración de direccionamiento IP, switching, enrutamiento estático y dinámico mediante simuladores.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Sistemas Embebidos</h5>
+                            <p class="card-text">Prototipado con microcontroladores ESP32 y Arduino, integrando sensores y actuadores por I2C/SPI.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Desarrollo Web</h5>
+                            <p class="card-text">Diseño de interfaces responsivas utilizando frameworks modernos como Bootstrap 5 y buenas prácticas frontend.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Bases de Datos</h5>
+                            <p class="card-text">Modelado entidad-relación, normalización de datos y consultas SQL optimizadas para sistemas transaccionales.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Programación Competitiva</h5>
+                            <p class="card-text">Resolución de problemas de alta complejidad analítica bajo restricciones estrictas de tiempo y memoria.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FORMULARIO DE CONTACTO (Usando sistema de rejillas) -->
+        <section id="contacto" class="container my-5 bg-light p-4 rounded shadow-sm">
+            <h2 class="text-center mb-4">Formulario de Contacto</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Ingrese su nombre">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4" placeholder="Escriba su mensaje aquí..."></textarea>
+                        </div>
+                        <div class="text-center">
+                            <input class="btn btn-danger px-4" type="submit" value="Enviar Mensaje">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 5. PIE DE PÁGINA (Footer con enlaces y datos del estudiante/materia) -->
+    <footer id="sobre-mi" class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5>Enlaces de Interés</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Documentación Bootstrap 5</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Plataforma Univalle</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Repositorio de Prácticas</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5>Datos del Estudiante y Materia</h5>
+                    <p class="mb-1">Estudiante: Luis Adrian Mejia Contreras</p>
+                    <p class="mb-1">Materia: Programación / Sistemas</p>
+                    <p class="text-muted small">&copy; 2026 - Todos los derechos reservados</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de JS interno -->
+    <script>
+        // aqui codigo js
+        let x = "univalle";
+        console.log("Cargado correctamente en: " + x);
+    </script>
+    
+    <!-- Incluir JS externo de Bootstrap con src -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
