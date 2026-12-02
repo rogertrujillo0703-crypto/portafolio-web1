@@ -8,9 +8,11 @@
   <link rel="stylesheet" href="../css/portafolio.css">
 </head>
 <body>
-<nav class="navbar navbar-expand-md navbar-light barra sticky-top">
+<div id="progreso"></div>
+<div class="fondo" aria-hidden="true"><span class="mancha m1"></span><span class="mancha m2"></span><span class="mancha m3"></span></div>
+<nav class="navbar navbar-expand-md barra sticky-top">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="../index.html">Portafolio Web I</a>
+    <a class="navbar-brand mono" href="../index.html">&lt;portafolio<span>/</span>&gt;</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="menu">
       <ul class="navbar-nav ms-auto">
@@ -25,75 +27,75 @@
 <header class="hero">
   <div class="container">
     <div class="row align-items-center g-5">
-      <div class="col text-center text-md-start order-2 order-md-1">
-        <p class="eyebrow mb-3">Portafolio · Programación Web I</p>
-        <h1 class="mb-3">Roger Trujillo Cortina</h1>
-        <p class="fw-semibold mb-2">Ingeniería de Sistemas Informáticos · Univalle Santa Cruz</p>
-        <p class="lead mb-0">Mis trabajos de Programación Web I, organizados por unidad. Cada actividad tiene su descripción, una captura y un botón para ver el trabajo real.</p>
+      <div class="col-12 col-md-auto text-center revelar"><span class="foto-wrap"><img src="img/foto-roger.jpg" class="foto" alt="Foto de Roger Trujillo Cortina" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22%3E%3Crect width=%2210%22 height=%2210%22 fill=%22%2315151f%22/%3E%3C/svg%3E'"></span></div>
+      <div class="col text-center text-md-start">
+        <span class="chip mb-3 revelar"><span class="punto"></span>Estudiante · Ing. de Sistemas Informáticos</span>
+        <h1 class="mb-3 revelar" style="font-size:clamp(2.2rem,5.5vw,4.2rem)">Roger<br><span class="grad">Trujillo Cortina</span></h1>
+        <p class="lead mb-0 revelar">Mis trabajos de <span class="escribe mono" data-palabras='["HTML y CSS","Bootstrap","JavaScript","Git y GitHub","Programación Web I"]'></span></p>
       </div>
-      <div class="col-12 col-md-auto text-center order-1 order-md-2"><img src="img/foto-roger.jpg" class="foto" alt="Foto de Roger Trujillo Cortina"></div>
     </div>
   </div>
 </header>
+<div class="cinta"><div class="cinta-track"><span>HTML5</span><span>CSS3</span><span>Bootstrap 5</span><span>JavaScript</span><span>DOM</span><span>Fetch API</span><span>JSON</span><span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>Responsive</span><span>Canva</span><span>HTML5</span><span>CSS3</span><span>Bootstrap 5</span><span>JavaScript</span><span>DOM</span><span>Fetch API</span><span>JSON</span><span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>Responsive</span><span>Canva</span></div></div>
 <main class="container py-5">
-  <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
-    <p class="mb-0">Mostrando <strong id="contador">16</strong> actividades</p>
+  <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-5 revelar">
+    <p class="mb-0 mono" style="color:var(--mut)">// mostrando <strong id="contador" style="color:var(--v1)">16</strong> actividades</p>
     <div class="filtros d-flex flex-wrap gap-2"><button class="btn btn-sm active" data-filtro="todas">Todas</button><button class="btn btn-sm" data-filtro="U1">U1</button><button class="btn btn-sm" data-filtro="U2">U2</button><button class="btn btn-sm" data-filtro="U3">U3</button><button class="btn btn-sm" data-filtro="U4">U4</button><button class="btn btn-sm" data-filtro="U5">U5</button></div>
   </div>
     <section class="mb-5" data-unidad="U1">
-      <h2 class="titulo-unidad mb-4"><span class="num">U1</span>Fundamentos de la web</h2>
-      <div class="row row-cols-1 row-cols-md-2 g-4">
-      <div class="col" data-unidad="U1">
+      <h2 class="titulo-unidad mb-4 revelar"><span class="num">U1</span>Fundamentos de la web</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+      <div class="col revelar" data-unidad="U1">
         <article class="card card-act h-100">
-          <img src="img/capturas/u1-01-sitios-ip.jpg" class="captura" alt="Captura de 15 sitios web y sus direcciones IP" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u1-01-sitios-ip.jpg" class="captura" alt="Captura de 15 sitios web y sus direcciones IP" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 1 · Fundamentos de la web</span>
+            <span class="badge badge-u align-self-start mb-2">U1 · Fundamentos de la web</span>
             <h3 class="h5 card-title">15 sitios web y sus direcciones IP</h3>
             <p class="card-text small text-body-secondary">Investigación de 15 sitios web conocidos y la dirección IP de su servidor, para entender cómo un nombre de dominio se traduce a una IP mediante DNS.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u1-01-sitios-ip/sitios-web-ip.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u1-01-sitios-ip/sitios-web-ip.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U1">
+      <div class="col revelar" data-unidad="U1">
         <article class="card card-act h-100">
-          <img src="img/capturas/u1-02-lenguajes-backend.jpg" class="captura" alt="Captura de Lenguajes de programación para backend" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u1-02-lenguajes-backend.jpg" class="captura" alt="Captura de Lenguajes de programación para backend" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 1 · Fundamentos de la web</span>
+            <span class="badge badge-u align-self-start mb-2">U1 · Fundamentos de la web</span>
             <h3 class="h5 card-title">Lenguajes de programación para backend</h3>
             <p class="card-text small text-body-secondary">Investigación de diez lenguajes usados en el lado del servidor (Ruby, Node.js, C++, C#, Perl, Scala, Kotlin, Java, PHP y Python) con sus características, ventajas y desventajas.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u1-02-lenguajes-backend/lenguajes-backend.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u1-02-lenguajes-backend/lenguajes-backend.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U1">
+      <div class="col revelar" data-unidad="U1">
         <article class="card card-act h-100">
-          <img src="img/capturas/u1-03-hosting.jpg" class="captura" alt="Captura de Infografía: hosting compartido y dedicado" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u1-03-hosting.jpg" class="captura" alt="Captura de Infografía: hosting compartido y dedicado" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 1 · Fundamentos de la web</span>
+            <span class="badge badge-u align-self-start mb-2">U1 · Fundamentos de la web</span>
             <h3 class="h5 card-title">Infografía: hosting compartido y dedicado</h3>
             <p class="card-text small text-body-secondary">Infografía que compara el hosting compartido y el dedicado: qué son, cómo funcionan, ventajas, desventajas, costos y para qué tipo de proyecto conviene cada uno.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u1-03-hosting/infografia-hosting.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u1-03-hosting/infografia-hosting.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U1">
+      <div class="col revelar" data-unidad="U1">
         <article class="card card-act h-100">
-          <img src="img/capturas/u1-04-servidor-vpn.jpg" class="captura" alt="Captura de Servidor VPN (trabajo en equipo)" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u1-04-servidor-vpn.jpg" class="captura" alt="Captura de Servidor VPN (trabajo en equipo)" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 1 · Fundamentos de la web</span>
+            <span class="badge badge-u align-self-start mb-2">U1 · Fundamentos de la web</span>
             <h3 class="h5 card-title">Servidor VPN (trabajo en equipo)</h3>
             <p class="card-text small text-body-secondary">Investigación y exposición sobre servidores VPN realizada con Nelson García: definición, funcionamiento del túnel cifrado, protocolos, usos y ventajas. Incluye documento y presentación.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u1-04-servidor-vpn/servidor-vpn.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u1-04-servidor-vpn/servidor-vpn.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               <a href="actividades/u1-04-servidor-vpn/servidor-vpn.pptx" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">Presentación (.pptx)</a>
             </div>
           </div>
@@ -102,45 +104,45 @@
       </div>
     </section>
     <section class="mb-5" data-unidad="U2">
-      <h2 class="titulo-unidad mb-4"><span class="num">U2</span>HTML y CSS</h2>
-      <div class="row row-cols-1 row-cols-md-2 g-4">
-      <div class="col" data-unidad="U2">
+      <h2 class="titulo-unidad mb-4 revelar"><span class="num">U2</span>HTML y CSS</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+      <div class="col revelar" data-unidad="U2">
         <article class="card card-act h-100">
-          <img src="img/capturas/u2-05-practicas-css.jpg" class="captura" alt="Captura de Prácticas de CSS: interno, externo y selectores" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u2-05-practicas-css.jpg" class="captura" alt="Captura de Prácticas de CSS: interno, externo y selectores" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 2 · HTML y CSS</span>
+            <span class="badge badge-u align-self-start mb-2">U2 · HTML y CSS</span>
             <h3 class="h5 card-title">Prácticas de CSS: interno, externo y selectores</h3>
             <p class="card-text small text-body-secondary">Tres prácticas para aplicar estilos: CSS interno con la etiqueta style, CSS externo en un archivo estilos.css (tabla de productos con filas alternadas) y uso de selectores de etiqueta, clase e id.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u2-05-practicas-css/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u2-05-practicas-css/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U2">
+      <div class="col revelar" data-unidad="U2">
         <article class="card card-act h-100">
-          <img src="img/capturas/u2-06-auditoria-html.jpg" class="captura" alt="Captura de Auditoría HTML" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u2-06-auditoria-html.jpg" class="captura" alt="Captura de Auditoría HTML" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 2 · HTML y CSS</span>
+            <span class="badge badge-u align-self-start mb-2">U2 · HTML y CSS</span>
             <h3 class="h5 card-title">Auditoría HTML</h3>
             <p class="card-text small text-body-secondary">Revisión del código HTML de un sitio web: estructura semántica, etiquetas, atributos, accesibilidad y errores encontrados, con propuestas de corrección.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u2-06-auditoria-html/auditoria-html.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u2-06-auditoria-html/auditoria-html.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U2">
+      <div class="col revelar" data-unidad="U2">
         <article class="card card-act h-100">
-          <img src="img/capturas/u2-07-color-tipografia-iconografia.jpg" class="captura" alt="Captura de Color, tipografía e iconografía en la web" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u2-07-color-tipografia-iconografia.jpg" class="captura" alt="Captura de Color, tipografía e iconografía en la web" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 2 · HTML y CSS</span>
+            <span class="badge badge-u align-self-start mb-2">U2 · HTML y CSS</span>
             <h3 class="h5 card-title">Color, tipografía e iconografía en la web</h3>
             <p class="card-text small text-body-secondary">Investigación sobre el uso del color, la tipografía y los íconos en el diseño web, acompañada de tres páginas de demostración en HTML y CSS.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u2-07-color-tipografia-iconografia/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u2-07-color-tipografia-iconografia/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               <a href="actividades/u2-07-color-tipografia-iconografia/investigacion.pdf" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">Investigación (PDF)</a>
             </div>
           </div>
@@ -149,45 +151,45 @@
       </div>
     </section>
     <section class="mb-5" data-unidad="U3">
-      <h2 class="titulo-unidad mb-4"><span class="num">U3</span>Bootstrap</h2>
-      <div class="row row-cols-1 row-cols-md-2 g-4">
-      <div class="col" data-unidad="U3">
+      <h2 class="titulo-unidad mb-4 revelar"><span class="num">U3</span>Bootstrap</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+      <div class="col revelar" data-unidad="U3">
         <article class="card card-act h-100">
-          <img src="img/capturas/u3-08-videojuegos-bootstrap.jpg" class="captura" alt="Captura de Sitio con Bootstrap: Top Videojuegos 2026" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u3-08-videojuegos-bootstrap.jpg" class="captura" alt="Captura de Sitio con Bootstrap: Top Videojuegos 2026" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 3 · Bootstrap</span>
+            <span class="badge badge-u align-self-start mb-2">U3 · Bootstrap</span>
             <h3 class="h5 card-title">Sitio con Bootstrap: Top Videojuegos 2026</h3>
             <p class="card-text small text-body-secondary">Sitio responsivo hecho con Bootstrap 5.3.8 en local: barra de navegación, carrusel, grilla de tarjetas con los juegos destacados, formulario de contacto y enlaces a fuentes.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u3-08-videojuegos-bootstrap/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u3-08-videojuegos-bootstrap/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U3">
+      <div class="col revelar" data-unidad="U3">
         <article class="card card-act h-100">
-          <img src="img/capturas/u3-09-album-mamiferos.jpg" class="captura" alt="Captura de Álbum de mamíferos" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u3-09-album-mamiferos.jpg" class="captura" alt="Captura de Álbum de mamíferos" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 3 · Bootstrap</span>
+            <span class="badge badge-u align-self-start mb-2">U3 · Bootstrap</span>
             <h3 class="h5 card-title">Álbum de mamíferos</h3>
             <p class="card-text small text-body-secondary">Álbum de fotos basado en la plantilla Album de Bootstrap: nueve mamíferos (león, jukumari, capibara, ballena azul, entre otros) en tarjetas con un dato curioso de cada uno.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u3-09-album-mamiferos/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u3-09-album-mamiferos/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U3">
+      <div class="col revelar" data-unidad="U3">
         <article class="card card-act h-100">
-          <img src="img/capturas/u3-10-infografia-bootstrap.jpg" class="captura" alt="Captura de Infografía de Bootstrap" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u3-10-infografia-bootstrap.jpg" class="captura" alt="Captura de Infografía de Bootstrap" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 3 · Bootstrap</span>
+            <span class="badge badge-u align-self-start mb-2">U3 · Bootstrap</span>
             <h3 class="h5 card-title">Infografía de Bootstrap</h3>
             <p class="card-text small text-body-secondary">Infografía hecha en Canva que explica cómo usar Bootstrap (CDN, descarga local y npm), su sistema de grillas de 12 columnas, los breakpoints y sus componentes principales.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u3-10-infografia-bootstrap/infografia-bootstrap.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u3-10-infografia-bootstrap/infografia-bootstrap.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
@@ -196,45 +198,45 @@
       </div>
     </section>
     <section class="mb-5" data-unidad="U4">
-      <h2 class="titulo-unidad mb-4"><span class="num">U4</span>JavaScript y DOM</h2>
-      <div class="row row-cols-1 row-cols-md-2 g-4">
-      <div class="col" data-unidad="U4">
+      <h2 class="titulo-unidad mb-4 revelar"><span class="num">U4</span>JavaScript y DOM</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+      <div class="col revelar" data-unidad="U4">
         <article class="card card-act h-100">
-          <img src="img/capturas/u4-11-selectores-js.jpg" class="captura" alt="Captura de Selectores en JavaScript" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u4-11-selectores-js.jpg" class="captura" alt="Captura de Selectores en JavaScript" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 4 · JavaScript y DOM</span>
+            <span class="badge badge-u align-self-start mb-2">U4 · JavaScript y DOM</span>
             <h3 class="h5 card-title">Selectores en JavaScript</h3>
             <p class="card-text small text-body-secondary">Página interactiva que demuestra getElementById, getElementsByClassName, getElementsByName, getElementsByTagName, querySelector y querySelectorAll, sobre una página de mamíferos.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u4-11-selectores-js/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u4-11-selectores-js/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U4">
+      <div class="col revelar" data-unidad="U4">
         <article class="card card-act h-100">
-          <img src="img/capturas/u4-12-perfil-dom.jpg" class="captura" alt="Captura de Perfil profesional: manipulación del DOM" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u4-12-perfil-dom.jpg" class="captura" alt="Captura de Perfil profesional: manipulación del DOM" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 4 · JavaScript y DOM</span>
+            <span class="badge badge-u align-self-start mb-2">U4 · JavaScript y DOM</span>
             <h3 class="h5 card-title">Perfil profesional: manipulación del DOM</h3>
             <p class="card-text small text-body-secondary">Sitio de 6 páginas con mi perfil profesional que aplica manipulación del DOM: cambio de contenido y estilos, clases, atributos, eventos y creación y eliminación de elementos con JavaScript.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u4-12-perfil-dom/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u4-12-perfil-dom/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               <a href="https://roger-trujillo-perfil.netlify.app" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">Publicado en Netlify</a>
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U4">
+      <div class="col revelar" data-unidad="U4">
         <article class="card card-act h-100">
-          <img src="img/capturas/u4-13-mapa-mental-apis.jpg" class="captura" alt="Captura de Mapa mental: consumo de APIs" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u4-13-mapa-mental-apis.jpg" class="captura" alt="Captura de Mapa mental: consumo de APIs" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 4 · JavaScript y DOM</span>
+            <span class="badge badge-u align-self-start mb-2">U4 · JavaScript y DOM</span>
             <h3 class="h5 card-title">Mapa mental: consumo de APIs</h3>
             <p class="card-text small text-body-secondary">Mapa mental sobre consumo de APIs REST: qué es una API, ciclo request/response, JSON, fetch con async/await, métodos HTTP y códigos de estado.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u4-13-mapa-mental-apis/mapa-mental-apis.png" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u4-13-mapa-mental-apis/mapa-mental-apis.png" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
@@ -243,45 +245,45 @@
       </div>
     </section>
     <section class="mb-5" data-unidad="U5">
-      <h2 class="titulo-unidad mb-4"><span class="num">U5</span>Control de versiones</h2>
-      <div class="row row-cols-1 row-cols-md-2 g-4">
-      <div class="col" data-unidad="U5">
+      <h2 class="titulo-unidad mb-4 revelar"><span class="num">U5</span>Control de versiones</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+      <div class="col revelar" data-unidad="U5">
         <article class="card card-act h-100">
-          <img src="img/capturas/u5-14-infografia-git.jpg" class="captura" alt="Captura de Infografía de Git" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u5-14-infografia-git.jpg" class="captura" alt="Captura de Infografía de Git" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 5 · Control de versiones</span>
+            <span class="badge badge-u align-self-start mb-2">U5 · Control de versiones</span>
             <h3 class="h5 card-title">Infografía de Git</h3>
             <p class="card-text small text-body-secondary">Infografía sobre Git: qué es, características, flujo de trabajo (working directory, staging, repositorio local y remoto), comandos básicos y trabajo en equipo con ramas.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u5-14-infografia-git/infografia-git.png" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u5-14-infografia-git/infografia-git.png" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U5">
+      <div class="col revelar" data-unidad="U5">
         <article class="card card-act h-100">
-          <img src="img/capturas/u5-15-alternativas-git.jpg" class="captura" alt="Captura de Alternativas a Git y GitHub" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u5-15-alternativas-git.jpg" class="captura" alt="Captura de Alternativas a Git y GitHub" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 5 · Control de versiones</span>
+            <span class="badge badge-u align-self-start mb-2">U5 · Control de versiones</span>
             <h3 class="h5 card-title">Alternativas a Git y GitHub</h3>
             <p class="card-text small text-body-secondary">Investigación en formato APA de sistemas de control de versiones (Mercurial, Bazaar, Fossil, SVN, Perforce, TFVC) y plataformas de alojamiento (GitLab, Bitbucket, Codeberg, Gitea, Forgejo, GitLab CE), con registro e instalación de TortoiseSVN.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u5-15-alternativas-git/alternativas-git.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u5-15-alternativas-git/alternativas-git.pdf" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               <a href="actividades/u5-15-alternativas-git/alternativas-git.docx" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">Documento Word</a>
             </div>
           </div>
         </article>
       </div>
-      <div class="col" data-unidad="U5">
+      <div class="col revelar" data-unidad="U5">
         <article class="card card-act h-100">
-          <img src="img/capturas/u5-16-salon-github.jpg" class="captura" alt="Captura de Trabajo colaborativo en GitHub: salón de belleza" loading="lazy">
+          <div class="img-wrap"><img src="img/capturas/u5-16-salon-github.jpg" class="captura" alt="Captura de Trabajo colaborativo en GitHub: salón de belleza" loading="lazy"></div>
           <div class="card-body d-flex flex-column">
-            <span class="badge badge-u align-self-start mb-2">Unidad 5 · Control de versiones</span>
+            <span class="badge badge-u align-self-start mb-2">U5 · Control de versiones</span>
             <h3 class="h5 card-title">Trabajo colaborativo en GitHub: salón de belleza</h3>
             <p class="card-text small text-body-secondary">Sitio de servicios de un salón de belleza desarrollado con Adrian usando ramas y pull requests en GitHub. Yo hice la página principal y el servicio de Corte y Estilismo.</p>
             <div class="mt-auto d-flex flex-wrap gap-2">
-              <a href="actividades/u5-16-salon-github/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa</a>
+              <a href="actividades/u5-16-salon-github/index.html" class="btn btn-sm btn-pf" target="_blank" rel="noopener">Vista previa &#8599;</a>
               <a href="https://github.com/rogertrujillo0703-crypto/salon-servicios_grupoa_Roger_Adrian" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">Repositorio en GitHub</a>
             </div>
           </div>
@@ -291,7 +293,7 @@
     </section>
 </main>
 <footer class="py-4 mt-5 text-center small">
-  <div class="container">Programación Web I · Universidad Privada del Valle · Santa Cruz · <span id="anio">2026</span><br>Roger Trujillo Cortina &amp; Luis Adrian Mejia Contreras</div>
+  <div class="container mono">Programación Web I · Univalle Santa Cruz · <span id="anio">2026</span> · Roger Trujillo Cortina &amp; Luis Adrian Mejia Contreras</div>
 </footer>
 <script src="../js/bootstrap.bundle.min.js"></script>
 <script src="../js/portafolio.js"></script>
