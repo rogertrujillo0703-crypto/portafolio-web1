@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="css/portafolio.css">
 </head>
 <body>
-<nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+<nav class="navbar navbar-expand-md navbar-light barra sticky-top">
   <div class="container">
     <a class="navbar-brand fw-bold" href="index.html">Portafolio Web I</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
@@ -22,38 +22,42 @@
   </div>
 </nav>
 
-<header class="hero py-5">
-  <div class="container py-4 text-center">
-    <p class="text-uppercase small fw-semibold mb-2" style="letter-spacing:.15em">Universidad Privada del Valle · Gestión II-2026</p>
-    <h1 class="display-5 fw-bold">Portafolio de Programación Web I</h1>
-    <p class="lead mx-auto" style="max-width:720px">Recopilación de los trabajos, prácticas y actividades que realizamos durante el semestre: desde los primeros pasos con HTML y CSS hasta Bootstrap, JavaScript y el control de versiones con Git y GitHub.</p>
+<header class="hero">
+  <div class="container">
+    <p class="eyebrow mb-3">Universidad Privada del Valle · Gestión II-2026</p>
+    <h1 class="mb-4">Un semestre de <em>código</em>,<br>de HTML a GitHub.</h1>
+    <p class="lead">Portafolio de Programación Web I: los trabajos, prácticas y actividades que hicimos en el semestre, desde la primera etiqueta HTML hasta Bootstrap, JavaScript y el control de versiones.</p>
   </div>
 </header>
 <main class="container py-5">
-  <h2 class="h3 text-center mb-4">Integrantes del grupo</h2>
-  <div class="row g-4 justify-content-center">
-    <div class="col-12 col-md-6 col-lg-5">
-      <div class="card card-est card-act shadow-sm h-100 text-center p-4">
-        <img src="roger/img/foto-roger.jpg" class="foto mx-auto mb-3" alt="Foto de Roger Trujillo">
-        <h3 class="h4 mb-1">Roger Trujillo Cortina</h3>
-        <p class="text-body-secondary mb-3">Ingeniería de Sistemas Informáticos</p>
-        <p class="small">16 actividades organizadas por unidad, con capturas y vistas previas de cada trabajo.</p>
-        <a href="roger/index.html" class="btn btn-pf mt-auto">Ver mi portafolio</a>
+  <h2 class="mb-4">Integrantes</h2>
+  <div class="row g-4">
+    <div class="col-12 col-lg-6">
+      <div class="card-est p-4 h-100 d-flex flex-column flex-sm-row gap-4 align-items-center">
+        <img src="roger/img/foto-roger.jpg" class="foto" alt="Foto de Roger Trujillo">
+        <div>
+          <h3 class="mb-1">Roger Trujillo Cortina</h3>
+          <p class="text-body-secondary small mb-3">Ingeniería de Sistemas Informáticos</p>
+          <p class="small">16 actividades organizadas por unidad, con capturas y vistas previas.</p>
+          <a href="roger/index.html" class="btn btn-pf">Ver portafolio &rarr;</a>
+        </div>
       </div>
     </div>
-    <div class="col-12 col-md-6 col-lg-5">
-      <div class="card card-est card-act shadow-sm h-100 text-center p-4">
-        <img src="adrian/img/foto-adrian.jpg" class="foto mx-auto mb-3" alt="Foto de Adrian Mejia">
-        <h3 class="h4 mb-1">Luis Adrian Mejia Contreras</h3>
-        <p class="text-body-secondary mb-3">Ingeniería de Sistemas Informáticos</p>
-        <p class="small">Actividades del semestre organizadas por unidad, con capturas y vistas previas.</p>
-        <a href="adrian/index.html" class="btn btn-pf mt-auto">Ver portafolio</a>
+    <div class="col-12 col-lg-6">
+      <div class="card-est p-4 h-100 d-flex flex-column flex-sm-row gap-4 align-items-center">
+        <img src="adrian/img/foto-adrian.jpg" class="foto" alt="Foto de Adrian Mejia">
+        <div>
+          <h3 class="mb-1">Luis Adrian Mejia Contreras</h3>
+          <p class="text-body-secondary small mb-3">Ingeniería de Sistemas Informáticos</p>
+          <p class="small">Actividades del semestre organizadas por unidad, con capturas y vistas previas.</p>
+          <a href="adrian/index.html" class="btn btn-pf">Ver portafolio &rarr;</a>
+        </div>
       </div>
     </div>
   </div>
-  <h2 class="h3 text-center mt-5 mb-4">Lo que aprendimos</h2>
-  <div class="row row-cols-2 row-cols-md-5 g-3 text-center">
-<div class="col"><div class="bg-white rounded-4 shadow-sm p-3 h-100"><div class="fw-bold text-primary">U1</div><div class="small">Fundamentos de la web</div></div></div><div class="col"><div class="bg-white rounded-4 shadow-sm p-3 h-100"><div class="fw-bold text-primary">U2</div><div class="small">HTML y CSS</div></div></div><div class="col"><div class="bg-white rounded-4 shadow-sm p-3 h-100"><div class="fw-bold text-primary">U3</div><div class="small">Bootstrap</div></div></div><div class="col"><div class="bg-white rounded-4 shadow-sm p-3 h-100"><div class="fw-bold text-primary">U4</div><div class="small">JavaScript y DOM</div></div></div><div class="col"><div class="bg-white rounded-4 shadow-sm p-3 h-100"><div class="fw-bold text-primary">U5</div><div class="small">Control de versiones</div></div></div>
+  <h2 class="mt-5 mb-4">El recorrido</h2>
+  <div class="row row-cols-2 row-cols-md-5 g-4">
+<div class="col"><div class="unidad-mini"><b>1</b><div class="small fw-semibold">Fundamentos de la web</div></div></div><div class="col"><div class="unidad-mini"><b>2</b><div class="small fw-semibold">HTML y CSS</div></div></div><div class="col"><div class="unidad-mini"><b>3</b><div class="small fw-semibold">Bootstrap</div></div></div><div class="col"><div class="unidad-mini"><b>4</b><div class="small fw-semibold">JavaScript y DOM</div></div></div><div class="col"><div class="unidad-mini"><b>5</b><div class="small fw-semibold">Control de versiones</div></div></div>
   </div>
 </main>
 <footer class="py-4 mt-5 text-center small">
